@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**MARVIN17C/MARVIN17C** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, me llamo Marvin 
 
-Here are some ideas to get you started:
+Proximo programador y especialista en Ciberseguridad y Redes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+
+
+
+
+
+
+## Pensaste alguna vez en...
+
+#### ¿Un bug es un error de la máquina o un reflejo de nuestra propia lógica?
+
+Siempre es nuestro. La computadora hace exactamente lo que le pedimos, no lo que queríamos que hiciera.
+
+#### ¿Cuál es el eslabón más débil de cualquier red?
+
+La confianza humana. Es mucho más fácil engañar a una persona que romper un algoritmo matemático.
+
+
+
+
+
+![Logo](https://i.redd.it/gilr7v7eb9ba1.png)
+
+
+
+## 🚀 Sobre Mi
+Soy un apasionado en las redes,servidores y la ciberseguridad. Distintos lenguajes-Frameworks-Softwares
+Me gusta usar Java, Python, C++, C#, Flask, Laravel 
+
